@@ -1,16 +1,143 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 📝 My Daily Diary – To-Do List
 
-Currently, two official plugins are available:
+<div align="center">
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### A Simple and Interactive Daily Task Management Application
 
-## React Compiler
+Built with React.js and JavaScript 🚀
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📌 Project Overview
+
+**My Daily Diary** is a React-based To-Do List application developed to help users organize their daily activities and manage tasks efficiently.
+
+It provides a simple and interactive interface for adding, viewing, tracking, and managing daily tasks.
+
+This project demonstrates the fundamentals of React development, component-based architecture, JavaScript logic, and frontend application development.
+
+## 🎯 Objectives
+
+- Understand React.js fundamentals.
+- Develop an interactive user interface.
+- Practice JavaScript programming.
+- Learn component-based development.
+- Improve frontend development skills.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend library |
+| JavaScript | Application logic |
+| HTML5 | Web page structure |
+| CSS3 | Styling and layout |
+| Vite | Development server and build tool |
+
+## ✨ Features
+
+- Add new daily tasks.
+- View and manage tasks.
+- Mark tasks as completed.
+- Delete tasks.
+- Simple and user-friendly interface.
+- Organize everyday activities.
+
+## 📂 Project Structure
+
+```text
+my-daily-diary/
+│
+├── public/
+├── src/
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Navanthika13/my-daily-diary.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd my-daily-diary
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the application
+
+```bash
+npm run dev
+```
+
+### 5. Open the application
+
+Visit the local URL displayed in your terminal.
+
+## 🔍 Application Usage
+
+1. Open the My Daily Diary application.
+2. Enter a task in the task input field.
+3. Add the task to your daily list.
+4. Mark tasks as completed when finished.
+5. Delete tasks when they are no longer needed.
+
+## 📚 Concepts Learned
+
+- React components
+- JSX syntax
+- JavaScript functions
+- Event handling
+- State management
+- CSS styling
+- Frontend development
+- Git and GitHub
+
+## 🚧 Future Improvements
+
+- Store tasks using local storage.
+- Add task deadlines and reminders.
+- Add task priority levels.
+- Implement task categories.
+- Improve responsive design.
+- Add dark mode.
+
+## 👩‍💻 Developer
+
+**Navanthika**
+
+Information Technology Student | Aspiring Software Developer
+
+[GitHub Profile](https://github.com/Navanthika13)
+
+[Project Repository](https://github.com/Navanthika13/my-daily-diary)
+
+---
+
+<div align="center">
+
+### 💜 Built with React.js
+
+**Plan | Organize | Achieve**
+
+</div>
